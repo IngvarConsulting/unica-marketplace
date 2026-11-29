@@ -98,18 +98,20 @@ claude plugin marketplace remove unica
 
 ## Delivery contract
 
-The Codex, Claude Code, and ZCode catalogs point at immutable version tags. DSH reads the index for its channel. Each version in the [next index](https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/refs/heads/next/index.json) pins the Git commit and package directory. The Unica publishing pipeline
-stages a release in `plugins/unica` first, without touching a catalog, and
-marks that commit with the candidate anchor `candidate-vX.Y.Z`; its install and
-upgrade checks resolve the anchor. Only after they pass does a promotion commit
-update the two tag-based catalogs of the channel, `.agents/plugins/marketplace.json` for
-Codex and `.claude-plugin/marketplace.json` for Claude Code and ZCode. The version tag
-`vX.Y.Z` is created on that promotion commit and pushed atomically with the
-branch, so the catalogs inside a tag always name the tag itself. A stable
-release is tagged on `main`, a candidate on `next`. See
-[MIGRATION.md](MIGRATION.md) for transition details.
+The Unica publishing pipeline first stages the package in `plugins/unica`. Its
+install and upgrade checks use a candidate anchor, `candidate-vX.Y.Z`, on the
+staging commit. After those checks pass, promotion publishes the channel
+catalogs and immutable version tag together. Stable versions are tagged on
+`main` and candidates on `next`. See [MIGRATION.md](MIGRATION.md) for the history.
 
-The `next` branch carries the candidate channel. Its two tag-based catalogs, named
+| Agent | Catalog | Package source |
+| --- | --- | --- |
+| Codex | `.agents/plugins/marketplace.json` | Release tag |
+| Claude Code | `.claude-plugin/marketplace.json` | Release tag |
+| ZCode | `.zcode-plugin/marketplace.json` | Release tag |
+| DeepSeek Harness | [DSH index on next](https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/refs/heads/next/index.json) | Commit and package directory |
+
+The `next` branch carries the candidate channel. Its tag-based catalogs, named
 `unica-next`, point at the immutable tag of the newest candidate or stable
 release and are never older than the `main` catalogs: a stable release pushes
 `main`, its tag and `next` in one atomic push, and leaves `next` alone only
