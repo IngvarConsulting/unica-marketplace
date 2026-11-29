@@ -1,71 +1,25 @@
 # Unica marketplace
 
-Public marketplace for [Unica](https://github.com/IngvarConsulting/unica), the
-1C:Enterprise development toolkit. One plugin directory serves both Codex and
-Claude Code: each host reads its own catalog and manifest and ignores the other.
+Install [Unica](https://github.com/IngvarConsulting/unica) to work with
+1C:Enterprise configuration files in Claude Code, Codex, ZCode, or DeepSeek Harness (DSH).
 
-## Install
+## Install and update
 
-Prerequisites: Git (Git for Windows on Windows) and one host — a compatible
-Codex CLI with `codex plugin` commands, or Claude Code 2.1.69 or newer. Node.js,
-Python, curl, wget, jq, and separate archive utilities are not required.
+Choose your agent to open its installation steps. Each guide also shows how to
+update Unica, switch channels, and open your project folder.
 
-### Codex
-
-```sh
-codex plugin marketplace add IngvarConsulting/unica-marketplace --ref main
-codex plugin add unica@unica
-```
-
-Open a new Codex task after installation. A running session keeps the skills and
-MCP configuration it started with.
-
-### Claude Code
-
-```sh
-claude plugin marketplace add IngvarConsulting/unica-marketplace
-claude plugin install unica@unica
-```
-
-Claude Code adds the catalog without a ref. Run `/reload-plugins` or start a new
-session afterwards; skills become available under the plugin namespace, for
-example `/unica:meta-validate`. Claude Code 2.1.68 and earlier reject the
-catalog's `git-subdir` source type and cannot load it at all.
-
-### Runtime download
-
-The first Unica MCP start downloads only the runtime for the current operating
-system and architecture, verifies the archive and every file by SHA-256, and
-publishes it atomically to the host cache. Later starts reuse that cache.
-
-| Host | Cache directory |
+| Agent | Installation guide |
 | --- | --- |
-| Codex | `$CODEX_HOME/unica/runtimes` (`~/.codex/unica/runtimes` by default) |
-| Claude Code | `${CLAUDE_PLUGIN_DATA}/runtimes`, which survives plugin updates |
+| Claude Code | [Install in Claude Code](https://ingvarconsulting.github.io/unica/index.html#claude) |
+| Codex | [Install in Codex](https://ingvarconsulting.github.io/unica/index.html#codex) |
+| ZCode | [Install in ZCode](https://ingvarconsulting.github.io/unica/index.html#zcode) |
+| DeepSeek Harness | [Install in DSH](https://ingvarconsulting.github.io/unica/index.html#dsh) |
 
-## Update
+To try a release candidate, follow the [next channel guide](https://ingvarconsulting.github.io/unica/next.html).
+On first use, Unica downloads and verifies the runtime for your platform. Later
+sessions reuse the cached runtime.
 
-### Codex
-
-```sh
-codex plugin marketplace upgrade unica
-codex plugin remove unica@unica
-codex plugin add unica@unica
-```
-
-The supported CLI has no `codex plugin upgrade`, so reinstalling after the
-catalog upgrade is a deliberate step. Open a new Codex task afterwards.
-
-### Claude Code
-
-```sh
-claude plugin marketplace update unica
-claude plugin update unica@unica
-```
-
-Then run `/reload-plugins`.
-
-## A branch or an exact version
+## Pin an exact version in Codex or Claude Code
 
 Add the marketplace by branch to follow a channel, or by tag to stay on one
 version:
@@ -90,7 +44,7 @@ claude plugin install unica@unica-next
 
 Tags `v0.9.1` through `v0.13.0-rc.5` name the staging commit, whose catalogs
 still named the previous version, so they install that version instead of
-their own: install those versions by branch. From `v0.13.0-rc.6` on, a tag
+their own. From `v0.13.0-rc.6` on, a tag
 installs its own version.
 
 A marketplace with the same name (`unica` or `unica-next`) that is already
@@ -124,11 +78,13 @@ claude plugin uninstall unica@unica
 claude plugin install unica@unica-next
 ```
 
-Update as in [Update](#update), with `unica-next` for the marketplace and
+Follow the [update instructions](https://ingvarconsulting.github.io/unica/next.html#install), with `unica-next` for the marketplace and
 `unica@unica-next` for the plugin. To return to stable releases, remove
 `unica@unica-next` and add `unica@unica` again.
 
 ## Uninstall
+
+In ZCode, remove Unica in **Settings → Plugins**. In DSH, remove it in **Plugins → Installed**. For Codex and Claude Code, use the commands below.
 
 ```sh
 codex plugin remove unica@unica
@@ -142,18 +98,18 @@ claude plugin marketplace remove unica
 
 ## Delivery contract
 
-Catalog entries point at immutable version tags. The Unica publishing pipeline
+The Codex, Claude Code, and ZCode catalogs point at immutable version tags. DSH reads the index for its channel. Each version in the [next index](https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/refs/heads/next/index.json) pins the Git commit and package directory. The Unica publishing pipeline
 stages a release in `plugins/unica` first, without touching a catalog, and
 marks that commit with the candidate anchor `candidate-vX.Y.Z`; its install and
 upgrade checks resolve the anchor. Only after they pass does a promotion commit
-update both catalogs of the channel, `.agents/plugins/marketplace.json` for
-Codex and `.claude-plugin/marketplace.json` for Claude Code. The version tag
+update the two tag-based catalogs of the channel, `.agents/plugins/marketplace.json` for
+Codex and `.claude-plugin/marketplace.json` for Claude Code and ZCode. The version tag
 `vX.Y.Z` is created on that promotion commit and pushed atomically with the
 branch, so the catalogs inside a tag always name the tag itself. A stable
 release is tagged on `main`, a candidate on `next`. See
 [MIGRATION.md](MIGRATION.md) for transition details.
 
-The `next` branch carries the candidate channel. Its catalogs, named
+The `next` branch carries the candidate channel. Its two tag-based catalogs, named
 `unica-next`, point at the immutable tag of the newest candidate or stable
 release and are never older than the `main` catalogs: a stable release pushes
 `main`, its tag and `next` in one atomic push, and leaves `next` alone only
