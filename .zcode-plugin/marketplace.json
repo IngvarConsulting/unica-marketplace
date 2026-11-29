@@ -13,10 +13,10 @@
         "source": "git-subdir",
         "url": "https://github.com/IngvarConsulting/unica-marketplace.git",
         "path": "plugins/unica",
-        "ref": "v0.17.0-rc.2"
+        "ref": "v0.17.0"
       },
       "description": "Practical 1C:Enterprise development workflows for ZCode.",
-      "version": "0.17.0-rc.2",
+      "version": "0.17.0",
       "author": {
         "name": "Ingvar Consulting, LLC",
         "url": "https://ingvar.pro"
@@ -39,7 +39,7 @@
         "code-analysis"
       ],
       "category": "Coding",
-      "icon": "https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/v0.17.0-rc.2/plugins/unica/assets/unica-icon.svg"
+      "icon": "https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/v0.17.0/plugins/unica/assets/unica-icon.svg"
     }
   ]
 }

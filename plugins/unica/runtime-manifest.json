@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "pluginVersion": "0.17.0-rc.2",
+  "pluginVersion": "0.17.0",
   "development": false,
   "source": {
     "repository": "https://github.com/IngvarConsulting/unica",
-    "commit": "212deb3dda4bf66ab52413f0220e9b6775dd0981"
+    "commit": "b5c5547f64f4e794ab640e5291a0147d61a0c335"
   },
   "release": {
     "repository": "https://github.com/IngvarConsulting/unica",
-    "tag": "v0.17.0-rc.2"
+    "tag": "v0.17.0"
   },
   "artifacts": {
     "bsl-analyzer": {
@@ -63,26 +63,26 @@
       }
     },
     "unica": {
-      "version": "0.17.0-rc.2",
+      "version": "0.17.0",
       "role": "core",
       "targets": {
         "darwin-arm64": {
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-darwin-arm64.tar.gz",
-            "sha256": "0c6b5ba4d93e46d7e8a736d43ab037e541967a7e8987dce43a721d77d8386084",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0-rc.2/unica-runtime-darwin-arm64.tar.gz"
+            "sha256": "a14929075a270d87dc630b7eef79deb6ac8c4682b2a14902341fdd3eefeccc0a",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-darwin-arm64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/darwin-arm64/unica",
-              "sha256": "a4e81c4a3b9d9b2502e847a253dd15b5580876054912c972120a51343517967a"
+              "sha256": "008efc042eba50bb503e33ccd7944fbbf35a2e7f978bc550ff969dcb3fa65bc6"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "66e5d0c11334b128ccfb11ae0582085fa66dbbdfd05b1141ecea639f0d4dae1a"
+              "sha256": "023774fbe11ed81c5c22a2a56a089a17e52dfbc284cba2f59ea392df671a1865"
             }
           ],
           "entrypoint": "bin/darwin-arm64/unica"
@@ -91,19 +91,19 @@
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-linux-x64.tar.gz",
-            "sha256": "c7b60d22b9d3d84874927bcc83cc9c6dba3df2f9182efcc2888cecade0e38a9c",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0-rc.2/unica-runtime-linux-x64.tar.gz"
+            "sha256": "6c050a17d833c309b3b076d9b145c6d51967224d0a22ce373d75fd5ec11a14ef",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-linux-x64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/linux-x64/unica",
-              "sha256": "7ee612c5e207b2fe4eb6f57259d7a32c716cd68e8eaeb15b20d56ff8bc6d41c4"
+              "sha256": "6276a9e3c04a01aefcd862126cdd3aa84719ce1112ab917e9c2948b5b844daad"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "668fed0f4a22465b545eccf69d9d3859415a69a5c34b408c5ecdb1eab48863eb"
+              "sha256": "c8201fff9c078f8d92aa8baeb6501681de7989d67e8c94e68599b48de0199004"
             }
           ],
           "entrypoint": "bin/linux-x64/unica"
@@ -112,19 +112,19 @@
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-win-x64.tar.gz",
-            "sha256": "89c5480ac0909db0513eb7afb56bf7e799aaa43e01841ad6d2ebb97a2b33f61a",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0-rc.2/unica-runtime-win-x64.tar.gz"
+            "sha256": "5089f80b6bf2a5bd71094376a3effb2f43e97a4985e7137e21353a825be64bdd",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-win-x64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/win-x64/unica.exe",
-              "sha256": "1de47126909b0b65c25d56ae37cbe899ab768a03661bf00d29985a1311c59f79"
+              "sha256": "e2793495db5b5809ee7eb9a656458a78f2518fd99666c44711ea17e48bbc4aab"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "c1948520ce057545c0cafdb722e8d304f7289d1a1aad08668f3ac24cec8a3fa0"
+              "sha256": "b8d068ff523b2293e83ec60170866595e93880b25fb30346848e0ebf4fbda19a"
             }
           ],
           "entrypoint": "bin/win-x64/unica.exe"
