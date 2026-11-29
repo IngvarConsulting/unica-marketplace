@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "title": "Unica (next)",
+  "plugins": [
+    {
+      "name": "@ingvarconsulting/unica",
+      "title": "Unica",
+      "description": "Practical 1C:Enterprise development workflows: the unica MCP server and the Unica skills.",
+      "versions": [
+        {
+          "version": "0.17.0-rc.1",
+          "publishTimestamp": 1795907472,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/IngvarConsulting/unica-marketplace.git",
+            "commit": "13c27a2fe5e3938bc8e47aaf8e50e734c6b4fa14",
+            "path": "plugins/unica"
+          }
+        }
+      ]
+    }
+  ]
+}
