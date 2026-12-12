@@ -1,6 +1,6 @@
 {
   "name": "@ingvarconsulting/unica",
-  "version": "0.18.0-rc.1",
+  "version": "0.18.0-rc.2",
   "private": true,
   "description": "Practical 1C:Enterprise development workflows: the unica MCP server and the Unica skills.",
   "type": "module",
@@ -39,6 +39,6 @@
   },
   "dependencies": {
     "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
-    "@modelcontextprotocol/client": "2.2.0"
+    "@modelcontextprotocol/client": "2.3.0"
   }
 }
