@@ -8,17 +8,17 @@
       "description": "Practical 1C:Enterprise development workflows: the unica MCP server and the Unica skills.",
       "versions": [
         {
-          "version": "0.18.0-rc.1",
-          "publishTimestamp": 1796634304,
+          "version": "0.18.0-rc.2",
+          "publishTimestamp": 1797114523,
           "source": {
             "type": "git",
             "url": "https://github.com/IngvarConsulting/unica-marketplace.git",
-            "commit": "c048c67b776f7f42429e2e3bacc3592d752a3f1b",
+            "commit": "6b9c21335c93becb5730fb427cff203dbda68fca",
             "path": "plugins/unica"
           }
         }
       ],
-      "icon": "https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/c048c67b776f7f42429e2e3bacc3592d752a3f1b/plugins/unica/assets/unica-icon.svg"
+      "icon": "https://raw.githubusercontent.com/IngvarConsulting/unica-marketplace/6b9c21335c93becb5730fb427cff203dbda68fca/plugins/unica/assets/unica-icon.svg"
     }
   ]
 }
