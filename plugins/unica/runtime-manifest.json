@@ -1,32 +1,32 @@
 {
   "schemaVersion": 2,
-  "pluginVersion": "0.17.0",
+  "pluginVersion": "0.18.0",
   "development": false,
   "source": {
     "repository": "https://github.com/IngvarConsulting/unica",
-    "commit": "b5c5547f64f4e794ab640e5291a0147d61a0c335"
+    "commit": "be83f80a658ae7bcb0e203832103d4fb50a48a5f"
   },
   "release": {
     "repository": "https://github.com/IngvarConsulting/unica",
-    "tag": "v0.17.0"
+    "tag": "v0.18.0"
   },
   "artifacts": {
     "bsl-analyzer": {
-      "version": "0.4.7",
+      "version": "0.4.8",
       "role": "engine",
       "targets": {
         "darwin-arm64": {
           "asset": {
             "mediaType": "application/octet-stream",
             "name": "bsl-analyzer-darwin-arm64",
-            "sha256": "082bf65de25450bb005b5705a1d8fc7aac1db38500144fb1c4fb5f007ca69128",
-            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.7-build.1/bsl-analyzer-darwin-arm64"
+            "sha256": "ab1ece39069182ea9811a2a18e15fa8a8e9df73a76c6fef001b453b012cc84d7",
+            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.8-build.1/bsl-analyzer-darwin-arm64"
           },
           "files": [
             {
               "executable": true,
               "path": "bsl-analyzer",
-              "sha256": "082bf65de25450bb005b5705a1d8fc7aac1db38500144fb1c4fb5f007ca69128"
+              "sha256": "ab1ece39069182ea9811a2a18e15fa8a8e9df73a76c6fef001b453b012cc84d7"
             }
           ]
         },
@@ -34,14 +34,14 @@
           "asset": {
             "mediaType": "application/octet-stream",
             "name": "bsl-analyzer-linux-x64",
-            "sha256": "bb11dc47d4722de36f00f0634817ad310847789703b76cef6c92afc425be09bd",
-            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.7-build.1/bsl-analyzer-linux-x64"
+            "sha256": "8a917cd4be31dc28f74e9caf436f76b9b42de5969d20c825adb74838010d4c16",
+            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.8-build.1/bsl-analyzer-linux-x64"
           },
           "files": [
             {
               "executable": true,
               "path": "bsl-analyzer",
-              "sha256": "bb11dc47d4722de36f00f0634817ad310847789703b76cef6c92afc425be09bd"
+              "sha256": "8a917cd4be31dc28f74e9caf436f76b9b42de5969d20c825adb74838010d4c16"
             }
           ]
         },
@@ -49,40 +49,40 @@
           "asset": {
             "mediaType": "application/octet-stream",
             "name": "bsl-analyzer-win-x64.exe",
-            "sha256": "dc70b3a94182b4b7ed54f6a3b33c458696466874192d6bc908b954052d218d61",
-            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.7-build.1/bsl-analyzer-win-x64.exe"
+            "sha256": "d8fed58807675d294605396bbca7a6b55a1de48d4b7440e1d592b2e96d0775ba",
+            "url": "https://github.com/IngvarConsulting/unica-toolchain/releases/download/bsl-analyzer-v0.4.8-build.1/bsl-analyzer-win-x64.exe"
           },
           "files": [
             {
               "executable": true,
               "path": "bsl-analyzer.exe",
-              "sha256": "dc70b3a94182b4b7ed54f6a3b33c458696466874192d6bc908b954052d218d61"
+              "sha256": "d8fed58807675d294605396bbca7a6b55a1de48d4b7440e1d592b2e96d0775ba"
             }
           ]
         }
       }
     },
     "unica": {
-      "version": "0.17.0",
+      "version": "0.18.0",
       "role": "core",
       "targets": {
         "darwin-arm64": {
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-darwin-arm64.tar.gz",
-            "sha256": "a14929075a270d87dc630b7eef79deb6ac8c4682b2a14902341fdd3eefeccc0a",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-darwin-arm64.tar.gz"
+            "sha256": "0b5fc4061aac29e41a43defbeb35497da6926049879659ec43bf524c3bcf1a90",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.18.0/unica-runtime-darwin-arm64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/darwin-arm64/unica",
-              "sha256": "008efc042eba50bb503e33ccd7944fbbf35a2e7f978bc550ff969dcb3fa65bc6"
+              "sha256": "ffc233c8c45d5f61a30f68ece1e8cb487de6191f4953ad9f6c3da91404e9b5ad"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "023774fbe11ed81c5c22a2a56a089a17e52dfbc284cba2f59ea392df671a1865"
+              "sha256": "a1b69e7c32eda0d9f83c10820510773eb793cc8338150b4b351bc153601283d9"
             }
           ],
           "entrypoint": "bin/darwin-arm64/unica"
@@ -91,19 +91,19 @@
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-linux-x64.tar.gz",
-            "sha256": "6c050a17d833c309b3b076d9b145c6d51967224d0a22ce373d75fd5ec11a14ef",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-linux-x64.tar.gz"
+            "sha256": "cdf3340c25fbb87e88d02905469f5d7cb9802c657f5193a1cfb73d4f2a3daf18",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.18.0/unica-runtime-linux-x64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/linux-x64/unica",
-              "sha256": "6276a9e3c04a01aefcd862126cdd3aa84719ce1112ab917e9c2948b5b844daad"
+              "sha256": "0e7902e5011269ea964be12f3a6494f1a4ca344a6e6e73efe08983bb884606c6"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "c8201fff9c078f8d92aa8baeb6501681de7989d67e8c94e68599b48de0199004"
+              "sha256": "de0a16180d8f5dd4130d0ef6e1fb9a203863e47d7d3aef43f4c42134bc6c27dc"
             }
           ],
           "entrypoint": "bin/linux-x64/unica"
@@ -112,19 +112,19 @@
           "asset": {
             "mediaType": "application/gzip",
             "name": "unica-runtime-win-x64.tar.gz",
-            "sha256": "5089f80b6bf2a5bd71094376a3effb2f43e97a4985e7137e21353a825be64bdd",
-            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.17.0/unica-runtime-win-x64.tar.gz"
+            "sha256": "699fc87c51b93f0fd3b93b2d7598954152523620f079ea9a09efba87736e4508",
+            "url": "https://github.com/IngvarConsulting/unica/releases/download/v0.18.0/unica-runtime-win-x64.tar.gz"
           },
           "files": [
             {
               "executable": true,
               "path": "bin/win-x64/unica.exe",
-              "sha256": "e2793495db5b5809ee7eb9a656458a78f2518fd99666c44711ea17e48bbc4aab"
+              "sha256": "53e7f64e83a5cd71858bf38b26a05a2db6af5c937620d6d5d4c16d26951503fb"
             },
             {
               "executable": false,
               "path": "third-party/manifest.json",
-              "sha256": "b8d068ff523b2293e83ec60170866595e93880b25fb30346848e0ebf4fbda19a"
+              "sha256": "b5b87a78dc7e34fa6e3f916225e3b17af7ff519b150381db648a86173c3f2f92"
             }
           ],
           "entrypoint": "bin/win-x64/unica.exe"
@@ -132,15 +132,15 @@
       }
     },
     "v8-runner": {
-      "version": "0.19.2",
+      "version": "0.19.14",
       "role": "engine",
       "targets": {
         "darwin-arm64": {
           "asset": {
             "mediaType": "application/gzip",
             "name": "v8-runner-macos-aarch64.tar.gz",
-            "sha256": "b348f06716b3a686b888ead4dfa9da70b9e47e39bbcd63da4de070005195430b",
-            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.2/v8-runner-macos-aarch64.tar.gz"
+            "sha256": "2fbb139c1a5ee40cdd7404453630e080ab7cceacc6fddc93a0e669d214872905",
+            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.14/v8-runner-macos-aarch64.tar.gz"
           },
           "files": [
             {
@@ -156,7 +156,7 @@
             {
               "executable": false,
               "path": "v8-runner-macos-aarch64/README.md",
-              "sha256": "c6b5a2c2f49eb25bef8438bc067d6f5f87cf09f8372b5e8bd6c241ad1a820c69"
+              "sha256": "6ecb974817fe3f4525b0a687ae69d764d51a8e3dfca471875870a5ad00f60e6e"
             },
             {
               "executable": false,
@@ -176,7 +176,7 @@
             {
               "executable": true,
               "path": "v8-runner-macos-aarch64/v8-runner",
-              "sha256": "0cb74993c4d0d1fbd7b6fafaadbd76d826f87b2cd4c02a72c6aeca680d98506b"
+              "sha256": "b75bdef0070a79aeb8bf5b5b7edd2f171863852602976e5c1833d86c8e5f1ecc"
             }
           ]
         },
@@ -184,8 +184,8 @@
           "asset": {
             "mediaType": "application/gzip",
             "name": "v8-runner-linux-x86_64-musl.tar.gz",
-            "sha256": "f1d601c4e7dff6d3ffa895871886f9eb018446ad4e909558f831abfe20e28554",
-            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.2/v8-runner-linux-x86_64-musl.tar.gz"
+            "sha256": "80099cb84fee21860500c2c1917ff823a50b4b25c90a1601baca5204a40145c4",
+            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.14/v8-runner-linux-x86_64-musl.tar.gz"
           },
           "files": [
             {
@@ -201,7 +201,7 @@
             {
               "executable": false,
               "path": "v8-runner-linux-x86_64-musl/README.md",
-              "sha256": "c6b5a2c2f49eb25bef8438bc067d6f5f87cf09f8372b5e8bd6c241ad1a820c69"
+              "sha256": "6ecb974817fe3f4525b0a687ae69d764d51a8e3dfca471875870a5ad00f60e6e"
             },
             {
               "executable": false,
@@ -221,7 +221,7 @@
             {
               "executable": true,
               "path": "v8-runner-linux-x86_64-musl/v8-runner",
-              "sha256": "5234132a082d14716b6f1227fe47fbe36dba6cb5be5d3a735f43f737202004b7"
+              "sha256": "f3b3b8ca183efca417e3ca1d4bdb3bcb73cb9765491c4de03aaed9ef38839f98"
             }
           ]
         },
@@ -229,8 +229,8 @@
           "asset": {
             "mediaType": "application/zip",
             "name": "v8-runner-windows-x86_64.zip",
-            "sha256": "a955ccf8507df3ab02e5162958c8dfdad42bc86610ef6c11907d68d86502d09e",
-            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.2/v8-runner-windows-x86_64.zip"
+            "sha256": "403f66103c986fd010bd2834dc4e34f8041e769e685c29071b8a5e260e53a5ea",
+            "url": "https://github.com/IngvarConsulting/v8-runner-rust/releases/download/v0.19.14/v8-runner-windows-x86_64.zip"
           },
           "files": [
             {
@@ -246,7 +246,7 @@
             {
               "executable": false,
               "path": "v8-runner-windows-x86_64/README.md",
-              "sha256": "c6b5a2c2f49eb25bef8438bc067d6f5f87cf09f8372b5e8bd6c241ad1a820c69"
+              "sha256": "6ecb974817fe3f4525b0a687ae69d764d51a8e3dfca471875870a5ad00f60e6e"
             },
             {
               "executable": false,
@@ -266,7 +266,7 @@
             {
               "executable": true,
               "path": "v8-runner-windows-x86_64/v8-runner.exe",
-              "sha256": "f41a6ee1e259ffcac8a91b3f2a04e2a5c26c81ab933b2d67f3d26c794979104f"
+              "sha256": "2962516164491813884e97c219d46b5d2b21523d1a80e259cd4f8495df38f049"
             }
           ]
         }
